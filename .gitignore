@@ -1,0 +1,28 @@
+# --- Ignorar todo el core de WordPress ---
+/wordpress_data/*
+!/wordpress_data/wp-content/
+
+# --- Dentro de wp-content, ignorar todo excepto WPCasa ---
+/wordpress_data/wp-content/*
+!/wordpress_data/wp-content/plugins/
+/wordpress_data/wp-content/plugins/*
+!/wordpress_data/wp-content/plugins/wpcasa/
+
+# --- Ignorar uploads (contenidos subidos) ---
+/wordpress_data/wp-content/uploads/
+
+# --- Ignorar temas (a menos que más adelante modifiques uno) ---
+/wordpress_data/wp-content/themes/
+
+# --- Ignorar base de datos y archivos del entorno ---
+/db_data/
+.env
+*.sql
+*.log
+
+# --- Ignorar archivos de sistema ---
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE
+.idea/
